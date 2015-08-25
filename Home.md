@@ -1,1 +1,1 @@
-For the MIST wiki can be found [here](https://github.com/mist-devel/mist-board/wiki).
+The MIST wiki can be found [here](https://github.com/mist-devel/mist-board/wiki).
